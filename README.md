@@ -1,1 +1,0 @@
-# telefono_inventoyidfuj
